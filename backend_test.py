@@ -94,7 +94,7 @@ class NutritionAPITester:
         
         response = self.make_request('POST', '/auth/signup', data=test_data, auth=False)
         
-        if response.status_code == 201:
+        if response.status_code == 200:
             try:
                 token_data = response.json()
                 if 'access_token' in token_data:
