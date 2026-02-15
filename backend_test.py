@@ -47,20 +47,23 @@ class NutritionAPITester:
     def make_request(self, method, endpoint, data=None, files=None, auth=True):
         """Make HTTP request with error handling"""
         url = f"{API_BASE}{endpoint}"
-        headers = {'Content-Type': 'application/json'}
+        headers = {}
         
         if auth and self.token:
             headers['Authorization'] = f'Bearer {self.token}'
         
-        if files:
-            # Remove Content-Type for multipart/form-data
-            headers.pop('Content-Type', None)
+        if files or (endpoint == '/meals/analyze' and data):
+            # For multipart/form-data (files) or meal analysis with form data
+            pass  # Don't set Content-Type, let requests handle it
+        else:
+            headers['Content-Type'] = 'application/json'
         
         try:
             if method == 'GET':
                 response = requests.get(url, headers=headers, timeout=30)
             elif method == 'POST':
-                if files:
+                if files or (endpoint == '/meals/analyze' and data):
+                    # Use form data for meal analysis
                     response = requests.post(url, files=files, data=data, headers=headers, timeout=60)
                 else:
                     response = requests.post(url, json=data, headers=headers, timeout=60)
