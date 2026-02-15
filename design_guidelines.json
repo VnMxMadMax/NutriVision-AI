@@ -1,0 +1,152 @@
+{
+  "identity": {
+    "persona": "E1",
+    "tone": "Organic, Trustworthy, Scientific yet Approachable",
+    "core_philosophy": "Nutrition is personal and organic. The UI should feel like a fresh meal—crisp, clean, and vibrant, not sterile like a hospital record.",
+    "anti_patterns": [
+      "No clinical blue/white sterile dashboards.",
+      "No generic 'robot' icons for AI.",
+      "No flat, boring lists—use visual cards.",
+      "No pure #000000 black—use deep forest green or charcoal."
+    ]
+  },
+  "typography": {
+    "headings": {
+      "family": "Manrope, sans-serif",
+      "weights": ["600", "700", "800"],
+      "usage": "Use for all page titles, section headers, and metric values. Tight tracking (-0.02em)."
+    },
+    "body": {
+      "family": "Inter, sans-serif",
+      "weights": ["400", "500"],
+      "usage": "Use for standard text, descriptions, and labels. Relaxed leading (1.6)."
+    },
+    "mono": {
+      "family": "JetBrains Mono, monospace",
+      "usage": "Use strictly for calorie numbers and macro data points to imply precision."
+    },
+    "import_url": "https://fonts.googleapis.com/css2?family=Manrope:wght@400;500;600;700;800&family=Inter:wght@400;500;600&family=JetBrains+Mono:wght@500&display=swap"
+  },
+  "colors": {
+    "palette": {
+      "background": {
+        "default": "#FAFAF9", 
+        "paper": "#FFFFFF",
+        "subtle": "#F5F5F4"
+      },
+      "primary": {
+        "main": "#4F772D",
+        "light": "#90A955",
+        "dark": "#31572C",
+        "foreground": "#FFFFFF"
+      },
+      "secondary": {
+        "main": "#ECF39E",
+        "foreground": "#31572C"
+      },
+      "accent": {
+        "main": "#D97706",
+        "hover": "#B45309"
+      },
+      "text": {
+        "primary": "#1C1C1E",
+        "secondary": "#57534E",
+        "muted": "#A8A29E"
+      },
+      "status": {
+        "success": "#4F772D",
+        "warning": "#F59E0B",
+        "error": "#EF4444",
+        "info": "#3B82F6"
+      }
+    },
+    "gradients": {
+      "hero": "linear-gradient(135deg, #FAFAF9 0%, #ECF39E 100%)",
+      "card_hover": "linear-gradient(180deg, rgba(255,255,255,0) 0%, rgba(79,119,45,0.05) 100%)"
+    }
+  },
+  "visual_enhancers": {
+    "radius": {
+      "default": "rounded-xl",
+      "button": "rounded-full",
+      "card": "rounded-2xl"
+    },
+    "shadows": {
+      "soft": "0 4px 20px -2px rgba(79, 119, 45, 0.05)",
+      "float": "0 10px 40px -10px rgba(79, 119, 45, 0.1)"
+    },
+    "textures": {
+      "grain": "url('data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSI0IiBoZWlnaHQ9IjQiPgo8cmVjdCB3aWR0aD0iNCIgaGVpZ2h0PSI0IiBmaWxsPSIjRkFGQUY5Ii8+CjxyZWN0IHdpZHRoPSIxIiBoZWlnaHQ9IjEiIGZpbGw9IiMwMDAiIG9wYWNpdHk9IjAuMDUiLz4KPC9zdmc+')",
+      "glass": "backdrop-blur-xl bg-white/70 border border-white/20 shadow-sm"
+    }
+  },
+  "layout_strategies": {
+    "marketing_hero": {
+      "type": "Asymmetric Split",
+      "description": "Left: Large emotive typography + CTA. Right: Floating 'Healthy Bowl' image with floating glass cards showing 'Protein: 24g' or 'Calories: 450'.",
+      "grid": "grid-cols-1 lg:grid-cols-12 gap-12"
+    },
+    "dashboard_bento": {
+      "type": "Density Grid",
+      "description": "Grid of nutrition stats. Main block: Daily Calorie Circle. Side blocks: Macros (Protein, Carbs, Fat). Bottom: Weekly trend.",
+      "classes": "grid grid-cols-1 md:grid-cols-3 lg:grid-cols-4 gap-6"
+    },
+    "upload_zone": {
+      "style": "Cinematic Dropzone",
+      "description": "Large dashed border area, but styled with a subtle organic background pattern. When dragging, animate a 'Scanning' glow effect."
+    }
+  },
+  "components": {
+    "buttons": {
+      "primary": "bg-primary text-primary-foreground hover:bg-primary/90 shadow-lg hover:shadow-xl transition-all duration-300 rounded-full px-8 py-6 font-semibold tracking-wide",
+      "secondary": "bg-secondary text-secondary-foreground hover:bg-secondary/80 border border-primary/10 rounded-full px-6 py-4 font-medium",
+      "ghost": "hover:bg-primary/5 text-primary font-medium"
+    },
+    "cards": {
+      "base": "bg-white border border-border/40 shadow-soft hover:shadow-float transition-all duration-300 rounded-2xl p-6",
+      "glass": "backdrop-blur-md bg-white/60 border border-white/50 shadow-sm"
+    },
+    "inputs": {
+      "style": "bg-white border-border/60 focus:border-primary focus:ring-4 focus:ring-primary/10 rounded-xl h-12 px-4 transition-all"
+    }
+  },
+  "motion": {
+    "libraries": ["framer-motion"],
+    "standard_transition": "transition-all duration-300 ease-out",
+    "micro_interactions": {
+      "hover_lift": "hover:-translate-y-1",
+      "click_press": "active:scale-95"
+    }
+  },
+  "media": {
+    "image_urls": {
+      "hero_main": "https://images.unsplash.com/photo-1747292718361-c838a9968ec7?crop=entropy&cs=srgb&fm=jpg&q=85",
+      "hero_alt": "https://images.unsplash.com/photo-1762631383556-7fa1365898b7?crop=entropy&cs=srgb&fm=jpg&q=85",
+      "lifestyle_happy": "https://images.unsplash.com/photo-1670272505340-d906d8d77d03?crop=entropy&cs=srgb&fm=jpg&q=85",
+      "lifestyle_active": "https://images.unsplash.com/photo-1670408378467-f6c5c297dd3f?crop=entropy&cs=srgb&fm=jpg&q=85",
+      "food_bowl": "https://images.unsplash.com/photo-1761315600943-d8a5bb0c499f?crop=entropy&cs=srgb&fm=jpg&q=85"
+    },
+    "icons": "lucide-react (Use crisp, thin strokes: stroke-width={1.5})"
+  },
+  "accessibility": {
+    "contrast_check": "Ensure primary green #4F772D is used on white backgrounds. Do not use pale green text.",
+    "focus_states": "ring-2 ring-offset-2 ring-primary"
+  },
+  "instructions_to_main_agent": [
+    "INSTALL `recharts` for nutrition visualization (Macros pie chart, Calorie bar chart).",
+    "INSTALL `framer-motion` for page transitions and the food scanning effect.",
+    "USE `lucide-react` for all icons.",
+    "UPDATE `tailwind.config.js` with the specific colors defined in this JSON.",
+    "Marketing Page: Use the 'Asymmetric Split' layout. Hero image should be the 'hero_main' URL.",
+    "Dashboard: Implement the 'Bento' grid for the 'Analysis Results' page.",
+    "AI Reasoning: Display this in a 'Glass' card with a 'Sparkles' icon to denote AI transparency.",
+    "Forms: Use Shadcn components but override the radius to `rounded-xl` and inputs to `h-12`.",
+    "Theme: Force LIGHT MODE structure by default (as per problem statement preference for whites/greens)."
+  ],
+  "universal_guidelines": [
+    "Do not use gradients for text.",
+    "Use 24px-32px padding inside cards.",
+    "Never center text on the dashboard unless it is a stat number.",
+    "Use 'sonner' for toast notifications."
+  ]
+}
