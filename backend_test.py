@@ -219,7 +219,7 @@ class NutritionAPITester:
             'description': 'Grilled chicken breast with brown rice and steamed broccoli'
         }
         
-        response = self.make_request('POST', '/meals/analyze', data=form_data)
+        response = self.make_request('POST', '/meals/analyze', data=form_data, files=None)
         
         if response.status_code == 200:
             try:
